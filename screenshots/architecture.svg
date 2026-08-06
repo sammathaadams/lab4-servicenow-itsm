@@ -1,0 +1,135 @@
+<svg viewBox="0 0 920 640" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="920" height="640" fill="#f4f6fb" rx="12"/>
+
+  <!-- Title -->
+  <text x="460" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#1a2340">Lab 4 — ServiceNow ITSM Architecture</text>
+  <text x="460" y="56" text-anchor="middle" font-size="12" fill="#5a6a8a">Instance: devXXXXX.service-now.com · Personal Developer Instance (free, no credit card) · Release: Washington+</text>
+
+  <!-- ====== SERVICENOW CLOUD BOUNDARY ====== -->
+  <rect x="20" y="72" width="880" height="330" rx="10" fill="#e8f0fe" stroke="#4285f4" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="36" y="94" font-size="13" font-weight="600" fill="#4285f4">☁  ServiceNow Cloud (SaaS — no infrastructure to provision)</text>
+
+  <!-- Instance box -->
+  <rect x="40" y="104" width="500" height="268" rx="8" fill="#ffffff" stroke="#34a853" stroke-width="2"/>
+  <!-- Instance header bar -->
+  <rect x="40" y="104" width="500" height="30" rx="8" fill="#34a853"/>
+  <text x="290" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">🖥  Personal Developer Instance</text>
+
+  <!-- Instance details -->
+  <text x="62" y="154" font-size="11" fill="#1a2340" font-weight="600">URL:</text>
+  <text x="110" y="154" font-size="11" fill="#444">devXXXXX.service-now.com</text>
+  <text x="62" y="172" font-size="11" fill="#1a2340" font-weight="600">Release:</text>
+  <text x="128" y="172" font-size="11" fill="#444">Washington (or newer stable)</text>
+  <text x="62" y="190" font-size="11" fill="#1a2340" font-weight="600">Cost:</text>
+  <text x="112" y="190" font-size="11" fill="#444">$0 — permanently free, no credit card</text>
+  <text x="62" y="208" font-size="11" fill="#1a2340" font-weight="600">Provisioning:</text>
+  <text x="148" y="208" font-size="11" fill="#444">10–15 minutes after Request Instance</text>
+  <text x="62" y="226" font-size="11" fill="#1a2340" font-weight="600">Hibernation:</text>
+  <text x="146" y="226" font-size="11" fill="#444">Idle 10 days → hibernates · 30 days → reclaimed</text>
+  <text x="62" y="244" font-size="11" fill="#1a2340" font-weight="600">Modules used:</text>
+  <text x="156" y="244" font-size="11" fill="#444">Incident · Change · Service Catalog · Reports</text>
+
+  <!-- Workaround callout inside instance box -->
+  <rect x="62" y="258" width="456" height="98" rx="6" fill="#fff8e1" stroke="#f9a825" stroke-width="1.5"/>
+  <text x="76" y="276" font-size="10" font-weight="700" fill="#e65100">⚠  Nav workaround — Change Management</text>
+  <text x="76" y="294" font-size="9.5" fill="#5a4632">Not pinned in the All application menu on this PDI.</text>
+  <text x="76" y="308" font-size="9.5" fill="#5a4632">Reach it via global search → "change request" →</text>
+  <text x="76" y="322" font-size="9.5" fill="#5a4632">Change Requests → Go to list view → New → Normal</text>
+  <text x="76" y="336" font-size="9.5" fill="#5a4632">(not Standard — Standard templates skip approval).</text>
+  <text x="76" y="350" font-size="9.5" fill="#888">See Step 5 below and SOP Section 6 for full detail.</text>
+
+  <!-- Developer Account badge -->
+  <rect x="560" y="104" width="300" height="60" rx="6" fill="#ffffff" stroke="#fbbc04" stroke-width="1.5"/>
+  <text x="578" y="124" font-size="11" font-weight="600" fill="#f9a825">📋  Developer Account</text>
+  <text x="578" y="140" font-size="11" fill="#444">developer.servicenow.com — free signup</text>
+  <text x="578" y="156" font-size="10" fill="#888">Email + password only, no credit card</text>
+
+  <!-- Admin Workstation box -->
+  <rect x="560" y="180" width="300" height="60" rx="6" fill="#ffffff" stroke="#9c27b0" stroke-width="1.5"/>
+  <text x="578" y="200" font-size="11" font-weight="600" fill="#9c27b0">💻  Admin Workstation</text>
+  <text x="578" y="216" font-size="11" fill="#444">Any browser — no VPN or RDP required</text>
+  <text x="578" y="232" font-size="10" fill="#888">https://devXXXXX.service-now.com</text>
+
+  <!-- GitHub box -->
+  <rect x="560" y="256" width="300" height="52" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+  <text x="578" y="276" font-size="11" font-weight="600" fill="#333">⚙  GitHub Repository</text>
+  <text x="578" y="292" font-size="10" fill="#555">sammathaadams/lab4-servicenow-itsm</text>
+  <text x="578" y="306" font-size="10" fill="#888">SOP · README · screenshots</text>
+
+  <!-- Local Mac box -->
+  <rect x="560" y="324" width="300" height="48" rx="6" fill="#ffffff" stroke="#4285f4" stroke-width="1.5"/>
+  <text x="578" y="342" font-size="11" font-weight="600" fill="#1a73e8">🍎  Local Machine</text>
+  <text x="578" y="358" font-size="10" fill="#555">Git + GitHub CLI — repo setup and push only</text>
+
+  <!-- Arrow: Admin → Instance -->
+  <line x1="560" y1="210" x2="542" y2="230" stroke="#9c27b0" stroke-width="1.5" marker-end="url(#arrowPurple)" stroke-dasharray="5,3"/>
+
+  <!-- ====== ITSM WORKFLOW PIPELINE ====== -->
+  <rect x="20" y="416" width="880" height="208" rx="10" fill="#e8f5e9" stroke="#34a853" stroke-width="2" stroke-dasharray="8,4"/>
+  <text x="36" y="438" font-size="13" font-weight="600" fill="#34a853">🎫  ITSM Workflow Pipeline — End User to Resolution</text>
+
+  <!-- Root node -->
+  <rect x="350" y="448" width="220" height="34" rx="6" fill="#34a853"/>
+  <text x="460" y="469" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">End User → Self-Service Portal</text>
+
+  <!-- Module 1 — Incident -->
+  <rect x="42" y="508" width="178" height="100" rx="6" fill="#ffffff" stroke="#1a73e8" stroke-width="1.5"/>
+  <rect x="42" y="508" width="178" height="22" rx="6" fill="#1a73e8"/>
+  <text x="131" y="523" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Incident Management</text>
+  <text x="58" y="546" font-size="9" fill="#333">📍 Service Desk → Incidents</text>
+  <text x="58" y="560" font-size="9" fill="#555">  New → In Progress → Resolved</text>
+  <text x="58" y="574" font-size="9" fill="#333">📄 Work notes + resolution notes</text>
+  <text x="58" y="588" font-size="9" fill="#888">  Goal: restore service fast</text>
+
+  <!-- Module 2 — Service Catalog -->
+  <rect x="240" y="508" width="178" height="100" rx="6" fill="#ffffff" stroke="#34a853" stroke-width="1.5"/>
+  <rect x="240" y="508" width="178" height="22" rx="6" fill="#34a853"/>
+  <text x="329" y="523" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Service Catalog</text>
+  <text x="256" y="546" font-size="9" fill="#333">📍 Catalog Definitions → Maintain Items</text>
+  <text x="256" y="560" font-size="9" fill="#555">  New Laptop Request item</text>
+  <text x="256" y="574" font-size="9" fill="#333">📄 4 variables · IT Hardware Team</text>
+  <text x="256" y="588" font-size="9" fill="#888">  Goal: self-service, cut ticket volume</text>
+
+  <!-- Module 3 — Change Management -->
+  <rect x="438" y="508" width="178" height="100" rx="6" fill="#ffffff" stroke="#ea4335" stroke-width="1.5"/>
+  <rect x="438" y="508" width="178" height="22" rx="6" fill="#ea4335"/>
+  <text x="527" y="523" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Change Management ⚠</text>
+  <text x="454" y="546" font-size="9" fill="#333">📍 Global search — not in All menu</text>
+  <text x="454" y="560" font-size="9" fill="#555">  Normal change → CAB approval</text>
+  <text x="454" y="574" font-size="9" fill="#333">📄 Test plan + backout plan required</text>
+  <text x="454" y="588" font-size="9" fill="#888">  Goal: minimal-risk change</text>
+
+  <!-- Module 4 — Reporting -->
+  <rect x="636" y="508" width="178" height="100" rx="6" fill="#ffffff" stroke="#ff6d00" stroke-width="1.5"/>
+  <rect x="636" y="508" width="178" height="22" rx="6" fill="#ff6d00"/>
+  <text x="725" y="523" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Reporting</text>
+  <text x="652" y="546" font-size="9" fill="#333">📍 Reports → Create New</text>
+  <text x="652" y="560" font-size="9" fill="#555">  Incident Volume by Priority</text>
+  <text x="652" y="574" font-size="9" fill="#333">📄 MTTR · Open Incidents by Agent</text>
+  <text x="652" y="588" font-size="9" fill="#888">  Goal: metrics drive decisions</text>
+
+  <!-- Connector lines: root → modules -->
+  <line x1="460" y1="482" x2="460" y2="500" stroke="#34a853" stroke-width="1.5"/>
+  <line x1="131" y1="500" x2="725" y2="500" stroke="#34a853" stroke-width="1.5"/>
+  <line x1="131" y1="500" x2="131" y2="508" stroke="#1a73e8" stroke-width="1.5"/>
+  <line x1="329" y1="500" x2="329" y2="508" stroke="#34a853" stroke-width="1.5"/>
+  <line x1="527" y1="500" x2="527" y2="508" stroke="#ea4335" stroke-width="1.5"/>
+  <line x1="725" y1="500" x2="725" y2="508" stroke="#ff6d00" stroke-width="1.5"/>
+
+  <!-- Arrow: Instance → Pipeline -->
+  <line x1="290" y1="372" x2="460" y2="448" stroke="#34a853" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrowGreen)"/>
+  <text x="300" y="410" font-size="9" fill="#34a853" font-weight="600">Runs all four ITSM modules</text>
+
+  <!-- Defs -->
+  <defs>
+    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#34a853"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#9c27b0"/>
+    </marker>
+  </defs>
+
+</svg>
