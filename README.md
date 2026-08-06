@@ -98,9 +98,9 @@ Work the ticket: set State to In Progress, assign it to yourself, add a work not
 
 ![Closed incident INC0010001 — Priority 3-Moderate, assigned to Beth Anglin](screenshots/incident-INC0010001-closed.png)
 
-![Resolution Information tab — resolution notes documenting the fix](screenshots/incident-resolution-notes.png)
+![Activity log — full incident lifecycle and work notes from New through Closed](screenshots/incident-activity-log.png)
 
-![Activity log — full incident lifecycle from New through Closed](screenshots/incident-activity-log.png)
+![Resolution Information tab — resolution notes documenting the fix](screenshots/incident-resolution-notes.png)
 
 ---
 
@@ -133,11 +133,11 @@ Change requests require manager approval before work begins on production infras
 
 Fill in the change (patch deployment scenario), add a Test Plan and Backout Plan under the Planning tab, then click **Submit** to save. Reopen the record and click **Request Approval** to move it to Pending Approval.
 
+![Change request CHG0030001 — Test Plan and Backout Plan completed under the Planning tab](screenshots/change-request-scheduled-with-plans.png)
+
 To approve as the admin user, open the **Approvers** tab, click **Requested** next to the approver's name to open the approval record, then click **Approve**.
 
 ![Approvers tab — CAB Approval group, Bernard Laboy approved](screenshots/change-approvers-tab.png)
-
-![Change request CHG0030001 — Scheduled state, Test Plan and Backout Plan filled in](screenshots/change-request-scheduled-with-plans.png)
 
 ---
 
